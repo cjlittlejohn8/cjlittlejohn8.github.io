@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Contact</h1>
+            <nav>
+                <a href="index.html">Home</a> 
+                <a href="solar-system-page2.html">Solar System</a> 
+                <a href="missions-page-3.html">Missions</a> 
+                <a href="space-facts-page-4.html">Space Facts</a> 
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <br>
+        <section>
+            <h2>Fill out this survey</h2>
+            <p>Use this form to share your thoughts and suggest another topic you would want to learn about.</p>
+            <form action="thanks.html" method="get">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name">
+                <br>
+                <br>
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email">
+                <br>
+                <br>
+                <br>
+                <label for="name">Which topics interest you?</label>
+                <br>
+                <br>
+                <input type="checkbox" id="space-history" name="topic" value="space-history">
+                <label for="space-history">The history of space exploration</label>
+                <input type="checkbox" id="search-life" name="topic" value="search-life">
+                <label for="search-life">Search for other forms of life</label>
+                <input type="checkbox" id="planets" name="topic" value="planets">
+                <label for="planets">Other planets in the universe</label>
+                <br>
+                <br>
+                <br>
+                <fieldset>
+                    <legend>How much do you know about space?</legend>
+                    <input type="radio" id="a-lot" name="space" value="a-lot">
+                    <label for="a-lot">I know a lot</label>
+                    <input type="radio" id="a-little" name="space" value="a-little">
+                    <label for="a-little">I know a little</label>
+                    <input type="radio" id="nothing" name="space" value="nothing">
+                    <label for="nothing">I don't know anything</label>
+                </fieldset>
+                <br>
+                <br>
+                <label for="choose">Do your think their are other forms of life on other planets</label>
+                <select id="choose" name="choose">
+                    <option value="">Choose an answer</option>
+                    <option value="yes">Yes</option>
+                    <option value="no">No</option>
+                    <option value="probably">Probably</option>
+                </select>
+                <br>
+                <br>
+                <br>
+                <label for="topic">What are some other things you want to discuss about space?</label>
+                <br>
+                <br>
+                <textarea id="topic" name="topic" rows="5" cols="40"></textarea>
+                <br>
+                <br>
+                <button>Submit</button>
+            </form>
+        </section>
+    </body>
+</html>
